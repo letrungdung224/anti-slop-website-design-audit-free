@@ -1,2 +1,22 @@
-# anti-slop-website-design-audit-free
-Free version of the Anti-Slop Website Design Audit skill. Pro version available on Agensi.
+# Anti-Slop Website Design Audit Pro — Free Starter
+
+Audit any website or app screen for generic AI-looking design and return a prioritised, screenshot-ready fix list.
+
+**English:** A free starter edition by Le Trung Dung: the core workflow and checklist. The Pro edition on Agensi adds the full playbook, scoring rubric, templates, worked examples and a validator script.
+
+**Tiếng Việt:** Bản khởi đầu miễn phí của Lê Trung Dũng: quy trình cốt lõi và danh sách kiểm tra. Bản Pro trên Agensi có thêm playbook đầy đủ, thang điểm, mẫu biểu, ví dụ làm thật và script kiểm tra.
+
+## Core workflow
+1. Capture desktop and mobile screenshots before judging anything
+2. Score hierarchy, typography, spacing, colour and imagery separately
+3. Flag generic patterns: stock gradients, identical cards, vague hero copy
+4. Rewrite the hero promise in one concrete sentence with a real proof point
+5. List fixes in impact order with exact sizes, weights and spacing values
+6. Re-check the fixed screen at phone width before calling it done
+
+## Deliverables
+- 0-100 design score with five sub-scores
+- Prioritised fix list with exact values
+- Rewritten hero headline and call to action
+
+MIT licence. Contributions welcome — see CONTRIBUTING.md.
