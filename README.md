@@ -20,3 +20,8 @@ Audit any website or app screen for generic AI-looking design and return a prior
 - Rewritten hero headline and call to action
 
 MIT licence. Contributions welcome — see CONTRIBUTING.md.
+
+## Download
+
+`GITHUB-ANTI-SLOP-WEBSITE-DESIGN-AUDIT-FREE-V1-1-3.zip` — the current free package (v1.1.3, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
+
